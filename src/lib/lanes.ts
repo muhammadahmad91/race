@@ -1,0 +1,1 @@
+export const LANES = [50, 120, 190, 260]
